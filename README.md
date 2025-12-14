@@ -1,46 +1,109 @@
-# Getting Started with Create React App
+# Klaviyo Design System POC
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A proof-of-concept project demonstrating design technologist capabilities, built incrementally using GitHub Issues as a roadmap.
 
-## Available Scripts
+## 🎯 Project Overview
 
-In the project directory, you can run:
+This POC is being built step-by-step following a structured set of GitHub Issues. Each issue represents a feature, enhancement, or task that contributes to building a comprehensive design system.
 
-### `npm start`
+## 🚀 Getting Started
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### Prerequisites
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- Node.js (v16 or higher)
+- npm or yarn
 
-### `npm test`
+### Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+# Install dependencies
+npm install
 
-### `npm run build`
+# Start development server
+npm start
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# Build for production
+npm run build
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Run tests
+npm test
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📋 Development Approach
 
-### `npm run eject`
+This project follows an **issue-driven development** approach:
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+1. **Review Issues**: Check `GITHUB_ISSUES.md` for the complete list of planned features
+2. **Select an Issue**: Pick an issue from the GitHub project board
+3. **Implement**: Build the feature according to the issue's acceptance criteria
+4. **Test**: Ensure all acceptance criteria are met
+5. **Commit**: Reference the issue number in your commit message (e.g., `#4 Add Select/Dropdown Component`)
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🛠️ Tech Stack
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+- **React 19** - UI library
+- **TypeScript** - Type safety
+- **Tailwind CSS** - Utility-first CSS framework
+- **Framer Motion** - Animation library (for motion features)
+- **Recharts** - Chart library (for data visualization features)
+- **Create React App** - Build tooling
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## 📁 Project Structure
 
-## Learn More
+```
+src/
+├── App.tsx              # Main application component
+├── App.css              # App-specific styles
+├── index.tsx            # Application entry point
+├── index.css            # Global styles
+└── [components/]        # Will be created as issues are completed
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🎨 Design System
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The design system will be built incrementally. See individual issues for:
+- Design tokens
+- Component library
+- Color palette
+- Typography
+- Spacing system
+
+## 📝 Issues & Roadmap
+
+See `GITHUB_ISSUES.md` for the complete list of planned issues, organized by category:
+
+- 🧩 Component Library
+- 📊 Data Visualizations
+- ✨ Motion Design
+- 🤖 AI Features
+- 🎨 Design System
+- ♿ Accessibility
+- 📚 Documentation & Testing
+- 🚀 Performance & Optimization
+
+## 🔍 Current Status
+
+**Status**: Starting fresh - ready to begin issue-driven development
+
+**Next Steps**:
+1. Set up GitHub repository and project board
+2. Create issues from `GITHUB_ISSUES.md`
+3. Start working through issues in priority order
+
+## 📖 Documentation
+
+- `GITHUB_ISSUES.md` - Complete list of planned issues
+- `PROJECT_SETUP.md` - Setup instructions for GitHub and project board
+- `QUICKSTART.md` - Quick reference guide (will be updated as features are added)
+
+## 🤝 Contributing
+
+This is a portfolio project, but contributions and feedback are welcome!
+
+## 📄 License
+
+This project is a portfolio piece for the Klaviyo Design Technologist role.
+
+---
+
+Built with ❤️ for Klaviyo
